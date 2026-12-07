@@ -1,0 +1,191 @@
+PS C:\Users\hotit\OneDrive\Python\TCC> & 'C:\Users\hotit\.local\bin\python3.14.exe' 'c:/Users/hotit/OneDrive/Python/TCC/Interface.py'
+✅ ITEM_DATABASE_COMPLETO: 200 itens carregados!
+======================================================================
+🎮 SIMULADOR DE DANO — LOL
+======================================================================
+
+📋 Tipo de interface:
+  [1] Padrão (rápida, defaults)
+  [2] Personalizada (controle total)
+
+Escolha (1 ou 2): 1
+
+======================================================================
+🔍 INTERFACE PADRÃO
+======================================================================
+
+📋 Campeão:
+  [1] Aatrox
+  [2] Ahri
+  [3] Jinx
+  [4] Zed
+  [5] Tahm Kench
+
+Escolha: 4
+
+📋 Rota:
+  [1] top
+  [2] mid
+  [3] adc
+  [4] jungle
+  [5] suporte
+
+Escolha: 2
+
+📋 Tipo de build:
+  [1] dps
+  [2] vida
+  [3] gold
+  [4] bruiser
+
+Escolha: 1
+
+⏳ Rodando simulação...
+✅ 174 campeões carregados com sucesso!
+⏳ Rodando runas...
+✅ Runas: 2 encontradas
+⏳ Rodando build...
+✅ Build inicial gerada: 6 itens
+⏳ Avaliando build...
+✅ Build avaliada
+  Hubris                         | custo:  2800 | valor: 12012.50 (stats: 12012.50, passiva: 0.00)
+  Gunmetal Greaves               | custo:  1100 | valor:   552.68 (stats: 552.68, passiva: 0.00)
+  Mortal Reminder                | custo:  3000 | valor:  7642.50 (stats: 7592.50, passiva: 50.00)
+  Axiom Arc                      | custo:  2750 | valor: 12512.50 (stats: 12512.50, passiva: 0.00)
+  Profane Hydra                  | custo:  2850 | valor: 12012.50 (stats: 12012.50, passiva: 0.00)
+  Bastionbreaker                 | custo:  3200 | valor: 12382.50 (stats: 12382.50, passiva: 0.00)
+  TOTAL                          | custo: 15700.0 | valor: 57115.18 | eficiência: 3.64
+  Hubris                         | custo:  2800 | valor: 12012.50 (stats: 12012.50, passiva: 0.00)
+  Gunmetal Greaves               | custo:  1100 | valor:   552.68 (stats: 552.68, passiva: 0.00)
+  Lord Dominik's Regards         | custo:  3300 | valor:  7692.50 (stats: 7692.50, passiva: 0.00)
+  Axiom Arc                      | custo:  2750 | valor: 12512.50 (stats: 12512.50, passiva: 0.00)
+  Profane Hydra                  | custo:  2850 | valor: 12012.50 (stats: 12012.50, passiva: 0.00)
+  Bastionbreaker                 | custo:  3200 | valor: 12382.50 (stats: 12382.50, passiva: 0.00)
+  TOTAL                          | custo: 16000.0 | valor: 57165.18 | eficiência: 3.57
+
+======================================================================
+📊 RELATÓRIO — ZED (Nível 11)
+   Rota: mid | Alvo: 3000 HP / 100 Armor / 70 MR
+   Tipo de build: dps
+======================================================================
+
+🔧 Habilidades: Q5 W1 E3 R2
+
+--- BUILD #1 ---
+  Keystone: Eletrocutar
+  Primária: Golpe Desleal / Sexto Sentido / Caçador de Tesouros
+  Secundária: precisao (absorcao_vital / dilacerar)
+  Terciária: adaptive_9 / adaptive_9 / hp_65
+
+  Build (ordem):
+    1. Hubris (2800g)
+    2. Gunmetal Greaves (1100g)
+    3. Mortal Reminder (3000g)
+    4. Axiom Arc (2750g)
+    5. Profane Hydra (2850g)
+    6. Bastionbreaker (3200g)
+
+  DPS:
+    Burst (3s):       1755
+    Médio (10s):      940
+    Sustentado (20s): 583
+
+  Dano total:        11661
+  Cura total:        180.4
+  Escudo total:      0.0
+  Vida efetiva:      2727
+  Eficiência gold:   3.64
+
+📋 TIMELINE (melhor build):
+  [  0.00s] R usado          | Dano:    477 | Marca inicia em +0.6s
+  [  0.60s] W usado          | Energy: 160
+  [  0.85s] ⚔️ ITENS: +170 dano
+  [  0.85s] AA              | Dano:    955
+  [  1.03s] 🔮 RUNAS: +206 dano
+  [  1.03s] E usado          | Dano:    357 | W reduzido 3s | Energy: 120
+  [  1.03s] Q usado (3x)    | Dano:   1743 | Energy: 95
+  [  1.28s] W SWAP (recast)  | Reposicionou
+  [  1.76s] ⚔️ ITENS: +170 dano
+  [  1.76s] AA +PASSIVA              | Dano:    574
+  [  2.67s] ⚔️ ITENS: +170 dano
+  [  2.67s] AA (esperando E) | Dano:    442
+  [  3.01s] ═══ MARCADOR 3s ═══ Dano: 5265 | Energia: 109 | Liandry: 0/3 | Riftmaker: 0/4
+  [  3.58s] ⚔️ ITENS: +170 dano
+  [  3.58s] AA (esperando E) | Dano:    442
+  [  3.76s] 💥 R DETONOU     | Dano:   1752 | Armazenado:   1854
+  [  3.76s] E usado          | Dano:    357 | W reduzido 3s | Energy: 75
+  [  3.76s] R SWAP (recast)  | Reposicionou
+  [  3.76s] 🎯 COMBO INICIAL TERMINADO
+  [  6.35s] ▶️ MINI COMBO (W em 1.15s)
+  [  6.35s] ⚔️ ITENS: +170 dano
+  [  6.35s] AA (mini)       | Dano:    884
+  [  6.53s] E usado (mini)   | Dano:    357 | Energy: 61
+  [  6.53s] W usado (mini)   | Energy: 21
+  [ 10.01s] ═══ MARCADOR 10s ═══ Dano: 9397 | Energia: 54 | Liandry: 0/3 | Riftmaker: 0/4
+  [ 10.13s] Q usado (2x) (mini) | Dano:   1162 | Energy: 30
+  [ 10.38s] W SWAP (mini)    | Reposicionou
+  [ 16.86s] ▶️ MINI COMBO (W em 2.57s)
+  [ 16.86s] ⚔️ ITENS: +170 dano
+  [ 16.86s] AA +PASSIVA (mini)       | Dano:    574
+  [ 17.04s] E usado (mini)   | Dano:    357 | Energy: 55
+  [ 17.04s] W usado (mini)   | Energy: 15
+
+--- BUILD #2 ---
+  Keystone: Invocar Aery
+  Primária: Axiom Arcanist / Transcendência / Chamuscar
+  Secundária: precisao (absorcao_vital / dilacerar)
+  Terciária: adaptive_9 / adaptive_9 / hp_65
+
+  Build (ordem):
+    1. Hubris (2800g)
+    2. Gunmetal Greaves (1100g)
+    3. Lord Dominik's Regards (3300g)
+    4. Axiom Arc (2750g)
+    5. Profane Hydra (2850g)
+    6. Bastionbreaker (3200g)
+
+  DPS:
+    Burst (3s):       1827
+    Médio (10s):      993
+    Sustentado (20s): 624
+
+  Dano total:        12478
+  Cura total:        189.3
+  Escudo total:      0.0
+  Vida efetiva:      2741
+  Eficiência gold:   3.57
+
+📋 TIMELINE (melhor build):
+  [  0.00s] R usado          | Dano:    477 | Marca inicia em +0.6s
+  [  0.60s] W usado          | Energy: 160
+  [  0.85s] ⚔️ ITENS: +170 dano
+  [  0.85s] AA              | Dano:    955
+  [  1.03s] 🔮 RUNAS: +206 dano
+  [  1.03s] E usado          | Dano:    357 | W reduzido 3s | Energy: 120
+  [  1.03s] Q usado (3x)    | Dano:   1743 | Energy: 95
+  [  1.28s] W SWAP (recast)  | Reposicionou
+  [  1.76s] ⚔️ ITENS: +170 dano
+  [  1.76s] AA +PASSIVA              | Dano:    574
+  [  2.67s] ⚔️ ITENS: +170 dano
+  [  2.67s] AA (esperando E) | Dano:    442
+  [  3.01s] ═══ MARCADOR 3s ═══ Dano: 5265 | Energia: 109 | Liandry: 0/3 | Riftmaker: 0/4
+  [  3.58s] ⚔️ ITENS: +170 dano
+  [  3.58s] AA (esperando E) | Dano:    442
+  [  3.76s] 💥 R DETONOU     | Dano:   1752 | Armazenado:   1854
+  [  3.76s] E usado          | Dano:    357 | W reduzido 3s | Energy: 75
+  [  3.76s] R SWAP (recast)  | Reposicionou
+  [  3.76s] 🎯 COMBO INICIAL TERMINADO
+  [  6.35s] ▶️ MINI COMBO (W em 1.15s)
+  [  6.35s] ⚔️ ITENS: +170 dano
+  [  6.35s] AA (mini)       | Dano:    884
+  [  6.53s] E usado (mini)   | Dano:    357 | Energy: 61
+  [  6.53s] W usado (mini)   | Energy: 21
+  [ 10.01s] ═══ MARCADOR 10s ═══ Dano: 9397 | Energia: 54 | Liandry: 0/3 | Riftmaker: 0/4
+  [ 10.13s] Q usado (2x) (mini) | Dano:   1162 | Energy: 30
+  [ 10.38s] W SWAP (mini)    | Reposicionou
+  [ 16.86s] ▶️ MINI COMBO (W em 2.57s)
+  [ 16.86s] ⚔️ ITENS: +170 dano
+  [ 16.86s] AA +PASSIVA (mini)       | Dano:    574
+  [ 17.04s] E usado (mini)   | Dano:    357 | Energy: 55
+  [ 17.04s] W usado (mini)   | Energy: 15
+PS C:\Users\hotit\OneDrive\Python\TCC> 

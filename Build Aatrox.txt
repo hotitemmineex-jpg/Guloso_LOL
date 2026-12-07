@@ -1,0 +1,267 @@
+PS C:\Users\hotit\OneDrive\Python\TCC> & 'C:\Users\hotit\.local\bin\python3.14.exe' 'c:/Users/hotit/OneDrive/Python/TCC/Interface.py'
+✅ ITEM_DATABASE_COMPLETO: 200 itens carregados!
+======================================================================
+🎮 SIMULADOR DE DANO — LOL
+======================================================================
+
+📋 Tipo de interface:
+  [1] Padrão (rápida, defaults)
+  [2] Personalizada (controle total)
+
+Escolha (1 ou 2): 1
+
+======================================================================
+🔍 INTERFACE PADRÃO
+======================================================================
+
+📋 Campeão:
+  [1] Aatrox
+  [2] Ahri
+  [3] Jinx
+  [4] Zed
+  [5] Tahm Kench
+
+Escolha: 1
+
+📋 Rota:
+  [1] top
+  [2] mid
+  [3] adc
+  [4] jungle
+  [5] suporte
+
+Escolha: 1
+
+📋 Tipo de build:
+  [1] dps
+  [2] vida
+  [3] gold
+  [4] bruiser
+
+Escolha: 1
+
+⏳ Rodando simulação...
+✅ 174 campeões carregados com sucesso!
+⏳ Rodando runas...
+✅ Runas: 2 encontradas
+⏳ Rodando build...
+✅ Build inicial gerada: 6 itens
+⏳ Avaliando build...
+✅ Build avaliada
+  Hubris                         | custo:  2800 | valor: 18288.00 (stats: 18288.00, passiva: 0.00)
+  Berserker's Greaves            | custo:  1100 | valor:   547.50 (stats: 547.50, passiva: 0.00)
+  Yun Tal Wildarrows             | custo:  3100 | valor: 15691.25 (stats: 15691.25, passiva: 0.00)
+  Lord Dominik's Regards         | custo:  3300 | valor: 11686.00 (stats: 11686.00, passiva: 0.00)
+  Profane Hydra                  | custo:  2850 | valor: 18288.00 (stats: 18288.00, passiva: 0.00)
+  Kraken Slayer                  | custo:  3000 | valor: 14287.60 (stats: 14287.60, passiva: 0.00)
+  TOTAL                          | custo: 16150.0 | valor: 78788.35 | eficiência: 4.88
+  Hubris                         | custo:  2800 | valor: 18288.00 (stats: 18288.00, passiva: 0.00)
+  Berserker's Greaves            | custo:  1100 | valor:   547.50 (stats: 547.50, passiva: 0.00)
+  Lord Dominik's Regards         | custo:  3300 | valor: 11686.00 (stats: 11686.00, passiva: 0.00)
+  Profane Hydra                  | custo:  2850 | valor: 18288.00 (stats: 18288.00, passiva: 0.00)
+  Yun Tal Wildarrows             | custo:  3100 | valor: 15691.25 (stats: 15691.25, passiva: 0.00)
+  Kraken Slayer                  | custo:  3000 | valor: 14287.60 (stats: 14287.60, passiva: 0.00)
+  TOTAL                          | custo: 16150.0 | valor: 78788.35 | eficiência: 4.88
+
+======================================================================
+📊 RELATÓRIO — AATROX (Nível 11)
+   Rota: top | Alvo: 3000 HP / 100 Armor / 70 MR
+   Tipo de build: dps
+======================================================================
+
+🔧 Habilidades: Q5 W1 E3 R2
+
+--- BUILD #1 ---
+  Keystone: Conquistador
+  Primária: Absorção Vital / Lenda: Espontaneidade / Dilacerar
+  Secundária: feiticaria (axiom_arcanist / chamuscar)
+  Terciária: adaptive_9 / adaptive_9 / hp_65
+
+  Build (ordem):
+    1. Hubris (2800g)
+    2. Berserker's Greaves (1100g)
+    3. Yun Tal Wildarrows (3100g)
+    4. Lord Dominik's Regards (3300g)
+    5. Profane Hydra (2850g)
+    6. Kraken Slayer (3000g)
+
+  DPS:
+    Burst (3s):       1987
+    Médio (10s):      1589
+    Sustentado (20s): 1456
+
+  Dano total:        29121
+  Cura total:        8153.9
+  Escudo total:      0.0
+  Vida efetiva:      16182
+  Eficiência gold:   4.88
+
+📋 TIMELINE (melhor build):
+  [  0.00s] R usado     | Volta em: 100.00s | AD +30% por 10s
+  [  0.25s] Q1 usado    | Dano:    867 | Passiva CD: 0.00s
+  [  0.85s] 🔮 RUNAS: +33 dano
+  [  0.85s] W (chain)   | Dano:    221
+  [  1.25s] Q2 usado    | Dano:   1100 | Passiva CD: 0.00s
+  [  1.85s] AA+PASSIVA | Dano:   2289
+  [  1.85s] ⚔️ ITENS: +133 dano
+  [  2.50s] W (tether)   | Dano:    205
+  [  2.50s] Q3 usado    | Dano:   1248 | Passiva CD: 8.94s
+  [  3.10s] ═══ MARCADOR 3s ═══ Dano acumulado: 5962
+  [  3.10s] E usado    | Reset AA
+  [  3.10s] AA         | Dano:    471
+  [  3.10s] ⚔️ ITENS: +133 dano
+  [  3.75s] 🎯 COMBO INICIAL TERMINADO
+  [  3.75s] AA         | Dano:   1315
+  [  3.75s] ⚔️ ITENS: +373 dano
+  [  4.39s] AA         | Dano:    603
+  [  4.39s] ⚔️ ITENS: +133 dano
+  [  5.04s] AA         | Dano:   1074
+  [  5.04s] ⚔️ ITENS: +133 dano
+  [  5.69s] AA         | Dano:    844
+  [  5.69s] ⚔️ ITENS: +373 dano
+  [  6.34s] ✨ PASSIVA PRONTA
+  [  6.34s] AA+PASSIVA | Dano:   1233
+  [  6.34s] ⚔️ ITENS: +133 dano
+  [  6.99s] AA         | Dano:    603
+  [  6.99s] ⚔️ ITENS: +133 dano
+  [  7.64s] AA         | Dano:   1315
+  [  7.64s] ⚔️ ITENS: +373 dano
+  [  8.28s] Q1 usado    | Dano:    832
+  [  8.88s] AA         | Dano:    603
+  [  8.88s] ⚔️ ITENS: +133 dano
+  [  9.53s] Q2 usado    | Dano:   1040
+  [ 10.13s] R expirou (buff AD acabou)
+  [ 10.13s] ═══ MARCADOR 10s ═══ Dano acumulado: 15895
+  [ 10.13s] E usado    | Reset AA
+  [ 10.13s] AA         | Dano:    857
+  [ 10.13s] ⚔️ ITENS: +133 dano
+  [ 10.78s] ✨ PASSIVA PRONTA
+  [ 10.78s] Q3 usado    | Dano:    992
+  [ 11.38s] 🔮 RUNAS: +33 dano
+  [ 11.38s] AA+PASSIVA | Dano:    894
+  [ 11.38s] ⚔️ ITENS: +373 dano
+  [ 12.04s] AA         | Dano:    857
+  [ 12.04s] ⚔️ ITENS: +133 dano
+  [ 12.70s] AA         | Dano:    495
+  [ 12.70s] ⚔️ ITENS: +133 dano
+  [ 13.36s] AA         | Dano:   1097
+  [ 13.36s] ⚔️ ITENS: +373 dano
+  [ 14.01s] AA         | Dano:    495
+  [ 14.01s] ⚔️ ITENS: +133 dano
+  [ 14.67s] AA         | Dano:    857
+  [ 14.67s] ⚔️ ITENS: +133 dano
+  [ 15.33s] AA         | Dano:    735
+  [ 15.33s] ⚔️ ITENS: +373 dano
+  [ 15.98s] E usado    | Reset AA
+  [ 15.98s] AA         | Dano:    857
+  [ 15.98s] ⚔️ ITENS: +133 dano
+  [ 16.63s] Q1 usado    | Dano:    661
+  [ 17.23s] ✨ PASSIVA PRONTA
+  [ 17.23s] AA+PASSIVA | Dano:    653
+  [ 17.23s] ⚔️ ITENS: +133 dano
+  [ 17.88s] W (chain)   | Dano:    167
+  [ 18.13s] Q2 usado    | Dano:    826
+  [ 18.73s] AA         | Dano:   1097
+  [ 18.73s] ⚔️ ITENS: +373 dano
+  [ 19.37s] Q3 usado    | Dano:    992
+  [ 19.97s] W (tether)   | Dano:    167
+  [ 19.97s] AA         | Dano:    495
+  [ 19.97s] ⚔️ ITENS: +133 dano
+
+--- BUILD #2 ---
+  Keystone: Eletrocutar
+  Primária: Golpe Desleal / Sexto Sentido / Caçador de Tesouros
+  Secundária: precisao (absorcao_vital / dilacerar)
+  Terciária: adaptive_9 / adaptive_9 / hp_65
+
+  Build (ordem):
+    1. Hubris (2800g)
+    2. Berserker's Greaves (1100g)
+    3. Lord Dominik's Regards (3300g)
+    4. Profane Hydra (2850g)
+    5. Yun Tal Wildarrows (3100g)
+    6. Kraken Slayer (3000g)
+
+  DPS:
+    Burst (3s):       1988
+    Médio (10s):      1552
+    Sustentado (20s): 1414
+
+  Dano total:        28277
+  Cura total:        7917.5
+  Escudo total:      0.0
+  Vida efetiva:      15792
+  Eficiência gold:   4.88
+
+📋 TIMELINE (melhor build):
+  [  0.00s] R usado     | Volta em: 100.00s | AD +30% por 10s
+  [  0.25s] Q1 usado    | Dano:    867 | Passiva CD: 0.00s
+  [  0.85s] 🔮 RUNAS: +33 dano
+  [  0.85s] W (chain)   | Dano:    221
+  [  1.25s] Q2 usado    | Dano:   1100 | Passiva CD: 0.00s
+  [  1.85s] AA+PASSIVA | Dano:   2289
+  [  1.85s] ⚔️ ITENS: +133 dano
+  [  2.50s] W (tether)   | Dano:    205
+  [  2.50s] Q3 usado    | Dano:   1248 | Passiva CD: 8.94s
+  [  3.10s] ═══ MARCADOR 3s ═══ Dano acumulado: 5962
+  [  3.10s] E usado    | Reset AA
+  [  3.10s] AA         | Dano:    471
+  [  3.10s] ⚔️ ITENS: +133 dano
+  [  3.75s] 🎯 COMBO INICIAL TERMINADO
+  [  3.75s] AA         | Dano:   1315
+  [  3.75s] ⚔️ ITENS: +373 dano
+  [  4.39s] AA         | Dano:    603
+  [  4.39s] ⚔️ ITENS: +133 dano
+  [  5.04s] AA         | Dano:   1074
+  [  5.04s] ⚔️ ITENS: +133 dano
+  [  5.69s] AA         | Dano:    844
+  [  5.69s] ⚔️ ITENS: +373 dano
+  [  6.34s] ✨ PASSIVA PRONTA
+  [  6.34s] AA+PASSIVA | Dano:   1233
+  [  6.34s] ⚔️ ITENS: +133 dano
+  [  6.99s] AA         | Dano:    603
+  [  6.99s] ⚔️ ITENS: +133 dano
+  [  7.64s] AA         | Dano:   1315
+  [  7.64s] ⚔️ ITENS: +373 dano
+  [  8.28s] Q1 usado    | Dano:    832
+  [  8.88s] AA         | Dano:    603
+  [  8.88s] ⚔️ ITENS: +133 dano
+  [  9.53s] Q2 usado    | Dano:   1040
+  [ 10.13s] R expirou (buff AD acabou)
+  [ 10.13s] ═══ MARCADOR 10s ═══ Dano acumulado: 15895
+  [ 10.13s] E usado    | Reset AA
+  [ 10.13s] AA         | Dano:    857
+  [ 10.13s] ⚔️ ITENS: +133 dano
+  [ 10.78s] ✨ PASSIVA PRONTA
+  [ 10.78s] Q3 usado    | Dano:    992
+  [ 11.38s] 🔮 RUNAS: +33 dano
+  [ 11.38s] AA+PASSIVA | Dano:    894
+  [ 11.38s] ⚔️ ITENS: +373 dano
+  [ 12.04s] AA         | Dano:    857
+  [ 12.04s] ⚔️ ITENS: +133 dano
+  [ 12.70s] AA         | Dano:    495
+  [ 12.70s] ⚔️ ITENS: +133 dano
+  [ 13.36s] AA         | Dano:   1097
+  [ 13.36s] ⚔️ ITENS: +373 dano
+  [ 14.01s] AA         | Dano:    495
+  [ 14.01s] ⚔️ ITENS: +133 dano
+  [ 14.67s] AA         | Dano:    857
+  [ 14.67s] ⚔️ ITENS: +133 dano
+  [ 15.33s] AA         | Dano:    735
+  [ 15.33s] ⚔️ ITENS: +373 dano
+  [ 15.98s] E usado    | Reset AA
+  [ 15.98s] AA         | Dano:    857
+  [ 15.98s] ⚔️ ITENS: +133 dano
+  [ 16.63s] Q1 usado    | Dano:    661
+  [ 17.23s] ✨ PASSIVA PRONTA
+  [ 17.23s] AA+PASSIVA | Dano:    653
+  [ 17.23s] ⚔️ ITENS: +133 dano
+  [ 17.88s] W (chain)   | Dano:    167
+  [ 18.13s] Q2 usado    | Dano:    826
+  [ 18.73s] AA         | Dano:   1097
+  [ 18.73s] ⚔️ ITENS: +373 dano
+  [ 19.37s] Q3 usado    | Dano:    992
+  [ 19.97s] W (tether)   | Dano:    167
+  [ 19.97s] AA         | Dano:    495
+  [ 19.97s] ⚔️ ITENS: +133 dano
+PS C:\Users\hotit\OneDrive\Python\TCC> 

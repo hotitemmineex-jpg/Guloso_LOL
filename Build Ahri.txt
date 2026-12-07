@@ -1,0 +1,177 @@
+PS C:\Users\hotit\OneDrive\Python\TCC> & 'C:\Users\hotit\.local\bin\python3.14.exe' 'c:/Users/hotit/OneDrive/Python/TCC/Interface.py'
+✅ ITEM_DATABASE_COMPLETO: 200 itens carregados!
+======================================================================
+🎮 SIMULADOR DE DANO — LOL
+======================================================================
+
+📋 Tipo de interface:
+  [1] Padrão (rápida, defaults)
+  [2] Personalizada (controle total)
+
+Escolha (1 ou 2): 1
+
+======================================================================
+🔍 INTERFACE PADRÃO
+======================================================================
+
+📋 Campeão:
+  [1] Aatrox
+  [2] Ahri
+  [3] Jinx
+  [4] Zed
+  [5] Tahm Kench
+
+Escolha: 2
+
+📋 Rota:
+  [1] top
+  [2] mid
+  [3] adc
+  [4] jungle
+  [5] suporte
+
+Escolha: 2
+
+📋 Tipo de build:
+  [1] dps
+  [2] vida
+  [3] gold
+  [4] bruiser
+
+Escolha: 1
+
+⏳ Rodando simulação...
+✅ 174 campeões carregados com sucesso!
+⏳ Rodando runas...
+✅ Runas: 2 encontradas
+⏳ Rodando build...
+✅ Build inicial gerada: 6 itens
+⏳ Avaliando build...
+✅ Build avaliada
+  Rabadon's Deathcap             | custo:  3500 | valor: 10972.00 (stats: 10972.00, passiva: 0.00)
+  Spellslinger's Shoes           | custo:  1100 | valor:  1492.06 (stats: 1492.06, passiva: 0.00)
+  Void Staff                     | custo:  3000 | valor:  8578.00 (stats: 8578.00, passiva: 0.00)
+  Shadowflame                    | custo:  3200 | valor: 10034.05 (stats: 9984.05, passiva: 50.00)
+  Lich Bane                      | custo:  2900 | valor:  9177.60 (stats: 9177.60, passiva: 0.00)
+  Horizon Focus                  | custo:  2700 | valor:  7630.00 (stats: 7580.00, passiva: 50.00)
+  TOTAL                          | custo: 16400.0 | valor: 47883.71 | eficiência: 2.92
+  Rabadon's Deathcap             | custo:  3500 | valor: 10972.00 (stats: 10972.00, passiva: 0.00)
+  Spellslinger's Shoes           | custo:  1100 | valor:  1492.06 (stats: 1492.06, passiva: 0.00)
+  Void Staff                     | custo:  3000 | valor:  8578.00 (stats: 8578.00, passiva: 0.00)
+  Shadowflame                    | custo:  3200 | valor: 10034.05 (stats: 9984.05, passiva: 50.00)
+  Lich Bane                      | custo:  2900 | valor:  9177.60 (stats: 9177.60, passiva: 0.00)
+  Horizon Focus                  | custo:  2700 | valor:  7630.00 (stats: 7580.00, passiva: 50.00)
+  TOTAL                          | custo: 16400.0 | valor: 47883.71 | eficiência: 2.92
+
+======================================================================
+📊 RELATÓRIO — AHRI (Nível 11)
+   Rota: mid | Alvo: 3000 HP / 100 Armor / 70 MR
+   Tipo de build: dps
+======================================================================
+
+🔧 Habilidades: Q5 W1 E3 R2
+
+--- BUILD #1 ---
+  Keystone: Eletrocutar
+  Primária: Golpe Desleal / Sexto Sentido / Caçador de Tesouros
+  Secundária: precisao (absorcao_vital / dilacerar)
+  Terciária: adaptive_9 / adaptive_9 / hp_65
+
+  Build (ordem):
+    1. Rabadon's Deathcap (3500g)
+    2. Spellslinger's Shoes (1100g)
+    3. Void Staff (3000g)
+    4. Shadowflame (3200g)
+    5. Lich Bane (2900g)
+    6. Horizon Focus (2700g)
+
+  DPS:
+    Burst (3s):       1207
+    Médio (10s):      558
+    Sustentado (20s): 472
+
+  Dano total:        9433
+  Cura total:        0.0
+  Escudo total:      0.0
+  Vida efetiva:      2248
+  Eficiência gold:   2.92
+
+📋 TIMELINE (melhor build):
+  [  0.00s] R ATIVADO (3 dashes, 15.0s)
+  [  0.00s] R dash 1 (DANO) | Dano: 401
+  [  0.50s] W usado | Dano: 622
+  [  0.50s] E usado | Dano: 816
+  [  0.50s] 🔮 RUNAS: +217 dano
+  [  0.75s] 🔮 RUNAS: +36 dano
+  [  0.75s] AA | Dano: 44
+  [  0.75s] ⚔️ ITENS: +427 dano
+  [  2.00s] Q usado | Dano: 1016
+  [  2.25s] AA | Dano: 44
+  [  4.01s] 🎯 COMBO 1/2 TERMINADO
+  [  4.01s] ═══ MARCADOR 3s ═══ Dano acumulado: 3622 | Liandry: 0/3 | Riftmaker: 0/4
+  [  7.20s] R dash 3 (DANO) | Dano: 371
+  [  7.70s] W usado | Dano: 576
+  [  7.70s] Q usado | Dano: 1016
+  [  8.45s] 🎯 COMBO 2/2 TERMINADO
+  [ 10.01s] ═══ MARCADOR 10s ═══ Dano acumulado: 5585 | Liandry: 0/3 | Riftmaker: 0/4
+  [ 12.89s] E usado (pós) | Dano: 756
+  [ 13.14s] 🔮 RUNAS: +36 dano
+  [ 13.14s] AA (pós) | Dano: 44
+  [ 13.14s] ⚔️ ITENS: +361 dano
+  [ 14.39s] Q usado (pós) | Dano: 1016
+  [ 14.64s] AA (pós) | Dano: 44
+  [ 19.59s] W usado (pós) | Dano: 576
+  [ 19.59s] Q usado (pós) | Dano: 1016
+
+--- BUILD #2 ---
+  Keystone: Chuva de Lâminas
+  Primária: Golpe Desleal / Sexto Sentido / Caçador de Tesouros
+  Secundária: precisao (absorcao_vital / dilacerar)
+  Terciária: adaptive_9 / adaptive_9 / hp_65
+
+  Build (ordem):
+    1. Rabadon's Deathcap (3500g)
+    2. Spellslinger's Shoes (1100g)
+    3. Void Staff (3000g)
+    4. Shadowflame (3200g)
+    5. Lich Bane (2900g)
+    6. Horizon Focus (2700g)
+
+  DPS:
+    Burst (3s):       1175
+    Médio (10s):      549
+    Sustentado (20s): 470
+
+  Dano total:        9395
+  Cura total:        0.0
+  Escudo total:      0.0
+  Vida efetiva:      2248
+  Eficiência gold:   2.92
+
+📋 TIMELINE (melhor build):
+  [  0.00s] R ATIVADO (3 dashes, 15.0s)
+  [  0.00s] R dash 1 (DANO) | Dano: 401
+  [  0.50s] W usado | Dano: 622
+  [  0.50s] E usado | Dano: 816
+  [  0.50s] 🔮 RUNAS: +217 dano
+  [  0.75s] 🔮 RUNAS: +36 dano
+  [  0.75s] AA | Dano: 44
+  [  0.75s] ⚔️ ITENS: +427 dano
+  [  2.00s] Q usado | Dano: 1016
+  [  2.25s] AA | Dano: 44
+  [  4.01s] 🎯 COMBO 1/2 TERMINADO
+  [  4.01s] ═══ MARCADOR 3s ═══ Dano acumulado: 3622 | Liandry: 0/3 | Riftmaker: 0/4
+  [  7.20s] R dash 3 (DANO) | Dano: 371
+  [  7.70s] W usado | Dano: 576
+  [  7.70s] Q usado | Dano: 1016
+  [  8.45s] 🎯 COMBO 2/2 TERMINADO
+  [ 10.01s] ═══ MARCADOR 10s ═══ Dano acumulado: 5585 | Liandry: 0/3 | Riftmaker: 0/4
+  [ 12.89s] E usado (pós) | Dano: 756
+  [ 13.14s] 🔮 RUNAS: +36 dano
+  [ 13.14s] AA (pós) | Dano: 44
+  [ 13.14s] ⚔️ ITENS: +361 dano
+  [ 14.39s] Q usado (pós) | Dano: 1016
+  [ 14.64s] AA (pós) | Dano: 44
+  [ 19.59s] W usado (pós) | Dano: 576
+  [ 19.59s] Q usado (pós) | Dano: 1016
+PS C:\Users\hotit\OneDrive\Python\TCC> 
